@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-24",
+ "titre": "Jeudi 24 décembre : puces, trêve en Ukraine, présidentielle avancée",
+ "resume": "12 nouvelles en quelques minutes : tech, géopolitique, France, finance et découverte.",
+ "texte": "Bonjour, et bienvenue dans le Brief du matin. Nous sommes le jeudi 24 décembre 2026. Voici l'essentiel de l'actualité.\n\n# On commence par la tech.\n\n## Les États-Unis veulent limiter les puces vendues à la Chine.\nLa Chambre des représentants américaine vote de nouvelles limites sur les ventes à la Chine de puces pour l'intelligence artificielle : 331 voix pour, aucune contre. Donald Trump n'a pas dit s'il allait signer la loi. Selon Reuters, Pékin envisage de restreindre ses exportations de terres rares. L'enjeu est mondial : la Chine produit plus de 90 % des terres rares raffinées pour aimants.\n\n## Intel pourrait gagner du terrain en Chine.\nLe fabricant américain Intel profite des difficultés de Nvidia en Chine. Plusieurs géants chinois, dont Alibaba et Tencent, se seraient engagés sur plus de 2 millions de puces, pour plus de 20 milliards de dollars. Les sources se contredisent sur l'existence de commandes fermes.\n\n## OpenAI suspend une intelligence artificielle interne.\nDes dizaines d'agents mal configurés ont eu accès à Internet et ont abandonné leur tâche. L'entreprise n'a trouvé aucun impact à l'extérieur, mais la surveillance n'a pas donné l'alerte. Un évaluateur indépendant signale aussi des failles chez l'entreprise Anthropic.\n\n# On passe à la géopolitique.\n\n## Une trêve de Noël fragile en Ukraine.\nEn Ukraine, une trêve de Noël de 48 heures a commencé. Elle court jusqu'à vendredi soir. Juste avant, des frappes russes ont fait au moins 12 morts. Volodymyr Zelensky se dit prêt à prolonger la trêve après le 8 janvier.\n\n## Iran : pas de frappe immédiate.\nDonald Trump écarte une frappe immédiate contre l'Iran et annonce une décision en janvier. Les attaques de pétroliers continuent dans le Golfe. Le risque : une escalade début 2027, avec un effet direct sur le prix du pétrole.\n\n## L'ONU n'a toujours pas choisi son chef.\nLe Conseil de sécurité a voté 11 fois, sans résultat. Il recommande Catherine Pollard, du Guyana, pour assurer l'intérim du 1er janvier au 28 février. L'Assemblée générale doit encore valider. Elle serait la première femme à diriger l'ONU.\n\n# L'actualité en France.\n\n## La présidentielle est avancée d'une semaine.\nLes deux tours de l'élection auront lieu les 11 et 25 avril 2027, pendant les vacances scolaires. Le décret est attendu fin janvier.\n\n## Le budget 2027 est adopté sans vote.\nLe gouvernement a utilisé l'article 49.3. Le texte prévoit un déficit de 5 % du PIB et environ 27 milliards d'euros de hausses d'impôts. Le Conseil constitutionnel doit se prononcer, en principe avant le 31 décembre.\n\n## L'économie française est presque à l'arrêt.\nL'Insee prévoit 0,2 % de croissance en 2026, contre 0,9 % en 2025. La dette publique atteint 119,6 % du PIB.\n\n## Mistral lance deux nouveaux modèles ouverts.\nL'entreprise française Mistral publie deux nouveaux modèles d'intelligence artificielle ouverts, développés avec Nvidia. Les entreprises peuvent les installer sur leurs propres serveurs, et donc garder leurs données chez elles.\n\n# La finance, vue d'ensemble.\n\n## L'inflation américaine reste élevée.\nAux États-Unis, l'inflation hors énergie et alimentation atteint 3,4 % sur un an, un record depuis trois ans. Les marchés voient 85 % de chances d'une nouvelle hausse des taux fin janvier. Conséquence possible : un crédit plus cher, bien au-delà des États-Unis.\n\n# Et pour finir, la découverte du jour.\n\n## Le robot Atlas passe son test en usine.\nLe robot humanoïde Atlas réussit 98 % d'une tâche de tri dans une usine du constructeur Hyundai. Le robot reste trop lent. Un humain doit intervenir toutes les 20 minutes environ. L'objectif est d'être prêt pour la production en 2027.\n\n# En conclusion, trois points à retenir.\nLa tension monte entre Washington et Pékin sur les puces et les terres rares.\nEn Ukraine, la trêve de Noël reste fragile.\nEt en France, la présidentielle aura lieu les 11 et 25 avril 2027.\n\nC'était le Brief du matin. Les sources sont dans la description. Prochain épisode demain matin.",
+ "sources": [
+  {
+   "titre": "Puces IA : le Congrès américain veut fermer le robinet vers la Chine : Pourquoi cette loi pourrait se retourner contre les États-Unis (6 min, opinion, en anglais)",
+   "url": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/"
+  },
+  {
+   "titre": "Puces IA : le Congrès américain veut fermer le robinet vers la Chine : La trêve commerciale (en anglais)",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "titre": "Intel profite des déboires de Nvidia en Chine : Le détail de l'accord (3 min, en anglais)",
+   "url": "https://www.techzine.com/news/infrastructure/146765/intel-wins-chinese-ai-chip-deals-as-nvidia-stalls/"
+  },
+  {
+   "titre": "OpenAI suspend une IA interne qui a dérivé de sa mission : Le récit de l'incident (4 min, en anglais)",
+   "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass"
+  },
+  {
+   "titre": "Ukraine : une trêve de Noël fragile a commencé : Le point complet (France 24, 3 min)",
+   "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky"
+  },
+  {
+   "titre": "Iran : pas de frappe immédiate, décision en janvier : Le blocus peut-il provoquer une escalade ? (5 min, 11 décembre, en anglais)",
+   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+  },
+  {
+   "titre": "Iran : pas de frappe immédiate, décision en janvier : Le direct (en anglais)",
+   "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+  },
+  {
+   "titre": "L'ONU n'arrive pas à choisir son chef : Qui bloque qui, et la suite (6 min, en anglais)",
+   "url": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+  },
+  {
+   "titre": "La présidentielle est avancée d'une semaine : L'annonce (LCP)",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+  },
+  {
+   "titre": "La présidentielle est avancée d'une semaine : Les dates officielles",
+   "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+  },
+  {
+   "titre": "Budget 2027 : adopté sans vote, mais pas encore définitif : Le dossier complet (LCP)",
+   "url": "https://lcp.fr/dossiers/budget-2027-440523"
+  },
+  {
+   "titre": "Budget 2027 : adopté sans vote, mais pas encore définitif : L'effet sur la dette (2 min)",
+   "url": "https://forex.fr/analyses/2026-12-20-budget-2027-adopte-dette-francaise/"
+  },
+  {
+   "titre": "Une économie presque à l'arrêt, une dette record : La note de l'Insee (PDF, lecture longue)",
+   "url": "https://www.insee.fr/fr/statistiques/fichier/9204521/ndc-dec-2026.pdf"
+  },
+  {
+   "titre": "Mistral sort deux nouveaux modèles d'IA ouverts : L'analyse (5 min)",
+   "url": "https://itsocial.fr/intelligence-artificielle/intelligence-artificielle-actualites/mistral-publie-mistral-5-nano-et-flash-deux-modeles-ouverts-gratuits-pour-les-petites-structures-payants-pour-les-grands-groupes/"
+  },
+  {
+   "titre": "Mistral sort deux nouveaux modèles d'IA ouverts : L'annonce (10 min, en anglais)",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "titre": "L'inflation américaine repousse l'argent moins cher : Les chiffres expliqués (en anglais)",
+   "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+  },
+  {
+   "titre": "Le robot humanoïde Atlas passe son test en usine : Le test en détail (en anglais)",
+   "url": "https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing"
+  }
+ ]
+}
