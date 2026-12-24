@@ -9,3 +9,5 @@ Podcast d'actualité, du lundi au vendredi : tech, géopolitique, France, financ
 Un nouveau fichier dans `episodes/` suffit : GitHub Actions fait le reste.
 
 Textes écrits par une intelligence artificielle (Claude, développé par Anthropic). Voix de synthèse : Pocket TTS de Kyutai (CC BY 4.0).
+
+Les épisodes sont déposés chaque matin de semaine.
