@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-30",
+ "titre": "Mercredi 30 décembre : puces, Cuba à l'ONU, budget",
+ "resume": "11 nouvelles en quelques minutes : tech, géopolitique, France, finance et découverte.",
+ "texte": "Bonjour, et bienvenue dans le Brief du matin. Nous sommes le mercredi 30 décembre 2026. Voici l'essentiel de l'actualité.\n\n# On commence par la tech.\n\n## Google veut rattraper Nvidia sur les puces.\nSelon l'agence Reuters, Google prévoit de faire fabriquer l'an prochain à peu près autant de puces d'intelligence artificielle que Nvidia, le leader du secteur. Ce n'est pas une annonce officielle. Un concurrent sérieux pourrait faire bouger les prix.\n\n## OpenAI serait en retard sur ses objectifs.\nD'après le Financial Times, le créateur de ChatGPT tournait fin novembre à environ 50 milliards de dollars de revenus par an, près de 20 % sous sa prévision. L'entreprise répond que ses revenus auprès des entreprises ont doublé au troisième trimestre.\n\n## Les failles de logiciels explosent.\nPrès de 19 000 failles sont recensées en décembre, contre environ 5 400 un an plus tôt, selon l'institut Epoch AI. L'intelligence artificielle aide à les trouver. On ne sait pas combien sont graves.\n\n# On passe à la géopolitique.\n\n## Sur Cuba, les États-Unis se retrouvent isolés.\nAu Conseil de sécurité de l'ONU, la France, le Royaume-Uni, la Russie et la Chine rejettent la justification américaine des frappes. La Colombie soutient Washington. Aucune résolution n'est adoptée.\n\n## Kiev est bombardée avant la trêve du Nouvel An.\nLa Russie a frappé la capitale dans la nuit. Les deux pays doivent ensuite échanger 1 400 prisonniers les 30 et 31 décembre, puis observer une trêve de 48 heures.\n\n## Un raid meurtrier frappe le Yémen.\nUne frappe attribuée à l'Arabie saoudite a touché le port de Mokha, tenu par le mouvement houthi. Les Houthis parlent de 37 morts, un bilan non vérifié. Riyad ne confirme pas. La zone borde une route maritime essentielle.\n\n# L'actualité en France.\n\n## Le budget 2027 attend son verdict.\nLe Conseil constitutionnel doit se prononcer ce mercredi, après 11 recours. Il peut annuler certaines mesures. Les textes doivent être publiés avant le 31 décembre.\n\n## Le paracétamol aura de nouveau un principe actif français.\nLe chimiste Seqens le produira en Isère, avec les premiers lots attendus à l'été 2027. L'objectif est que 80 % du paracétamol vendu en France l'utilise d'ici 2028.\n\n## Au lycée, l'académie peut lancer un conseil de discipline.\nUn décret permet au directeur académique d'agir sans l'accord du chef d'établissement. L'exclusion définitive n'est pas possible dans ce cadre. Un syndicat enseignant dénonce des pouvoirs sans garde-fou.\n\n# La finance, vue d'ensemble.\n\n## Les rachats d'entreprises approchent leur record.\nEn 2026, les fusions et acquisitions dépassent 5 100 milliards de dollars dans le monde, en hausse d'environ 16 %. La course à l'intelligence artificielle pousse le secteur de la tech à un niveau jamais vu.\n\n# Et pour finir, la découverte du jour.\n\n## L'intelligence artificielle aurait aidé à une grande preuve mathématique.\nUn auteur anonyme affirme avoir démontré une partie importante d'un vaste programme de recherche, appelé programme de Langlands. La preuve compte 18 millions de lignes, vérifiables par ordinateur. Les contrôles sont encourageants, mais elle n'est pas encore validée.\n\n# En conclusion, trois points à retenir.\nLes États-Unis sont isolés à l'ONU après leurs frappes sur Cuba.\nEn Ukraine, la trêve arrive après une nuit de bombardements.\nEt en France, le budget 2027 attend son verdict.\n\nC'était le Brief du matin. Les sources sont dans la description. Prochain épisode demain matin.",
+ "sources": [
+  {
+   "titre": "Reuters : la domination de Nvidia s'effrite (en anglais)",
+   "url": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist"
+  },
+  {
+   "titre": "TrendForce : la production de puces de Google (en anglais)",
+   "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes"
+  },
+  {
+   "titre": "Crypto Briefing : la croissance d'OpenAI ralentit (en anglais)",
+   "url": "https://cryptobriefing.com/openai-revenue-growth-slows-misses-q4-targets-ft/"
+  },
+  {
+   "titre": "Stock Analysis : OpenAI sous ses objectifs (en anglais)",
+   "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
+  },
+  {
+   "titre": "AI Weekly : le nombre de failles en décembre (en anglais)",
+   "url": "https://aiweekly.co/alerts/techcrunch-december-flaw-count-nears-19000-amid-ai-patching-squeeze"
+  },
+  {
+   "titre": "GoKawiil : les signalements de failles ont plus que doublé (en anglais)",
+   "url": "https://gokawiil.com/article/384079"
+  },
+  {
+   "titre": "Entrevue : Washington isolé à l'ONU",
+   "url": "https://entrevue.fr/monde/cuba-washington-isole-a-lonu-paris-et-londres-refusent-de-soutenir/"
+  },
+  {
+   "titre": "NPR : la réunion du Conseil de sécurité (en anglais)",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+  },
+  {
+   "titre": "Ouest-France : frappes sur Kiev",
+   "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-sur-kiev-crainte-dune-attaque-massive-cinq-morts-a-zaporijia-le-point-sur-la-nuit-b8c9a130-024c-11f2-a58a-82dd8596aa49"
+  },
+  {
+   "titre": "Al Jazeera : frappes à Zaporijia avant l'échange de prisonniers (en anglais)",
+   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+  },
+  {
+   "titre": "The Defense Post : frappe sur Mokha (en anglais)",
+   "url": "https://thedefensepost.com/2026/12/29/saudi-strike-yemen-mocha/"
+  },
+  {
+   "titre": "Cyprus Mail : le bilan du raid (en anglais)",
+   "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold"
+  },
+  {
+   "titre": "Entrevue : onze recours sur les budgets 2027",
+   "url": "https://entrevue.fr/politique/budgets-2027-onze-recours-devant-le-conseil-constitutionnel-decisions/"
+  },
+  {
+   "titre": "LCP : le budget devant le Conseil constitutionnel",
+   "url": "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217"
+  },
+  {
+   "titre": "Pharmactu : un principe actif français pour le paracétamol",
+   "url": "https://pharmactu.fr/articles/paracetamol-principe-actif-francais-roussillon-ete-2027-accord-upsa-opella"
+  },
+  {
+   "titre": "Idéal Investisseur : relocaliser le paracétamol",
+   "url": "https://www.ideal-investisseur.fr/eco-politique/reindustrialisation-comment-la-france-entend-rendre-economiquement-viable-la-production-de-paracetamol-34350.html"
+  },
+  {
+   "titre": "Europe 1 : conseils de discipline et académie",
+   "url": "https://www.europe1.fr/societe/au-lycee-les-conseils-de-discipline-peuvent-desormais-etre-engages-par-lacademie-1265164"
+  },
+  {
+   "titre": "franceinfo : un syndicat dénonce le décret",
+   "url": "https://www.franceinfo.fr/societe/education/le-decret-qui-modifie-le-cadre-des-conseils-de-discipline-au-lycee-donne-tout-pouvoir-aux-representants-du-ministere-denonce-un-syndicat-enseignant_8348876.html"
+  },
+  {
+   "titre": "Quartz : les fusions-acquisitions en 2026 (en anglais)",
+   "url": "https://qz.com/global-merger-deal-value-tops-5-trillion-ai-deals-lead-122826"
+  },
+  {
+   "titre": "LSEG : un marché record et concentré (en anglais)",
+   "url": "https://www.lseg.com/en/insights/data-analytics/global-m-and-a-update-a-record-breaking-market-thats-becoming-increasingly-concentrated"
+  },
+  {
+   "titre": "Scientific American : une preuve mathématique avec l'IA (en anglais)",
+   "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+  },
+  {
+   "titre": "The Decoder : le programme de Langlands (en anglais)",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+  }
+ ]
+}
