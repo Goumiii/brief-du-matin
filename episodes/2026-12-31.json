@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-31",
+ "titre": "Jeudi 31 décembre : trêve, budget, Starship",
+ "resume": "11 nouvelles en quelques minutes : tech, géopolitique, France, finance et découverte.",
+ "texte": "Bonjour, et bienvenue dans le Brief du matin. Nous sommes le jeudi 31 décembre 2026. Voici l'essentiel de l'actualité.\n\n# On commence par la tech.\n\n## Google s'est fait voler du code de son intelligence artificielle.\nUn intrus a copié du code de deux modèles Gemini 4, déjà accessibles au public, les 24 et 25 décembre. Google dit n'avoir vu aucun accès aux données des clients. La quantité de code volé n'est pas précisée.\n\n## Oracle emprunterait pour acheter les puces d'OpenAI.\nSelon le média The Information, seule source à ce stade, le fabricant Broadcom prêterait jusqu'à 15,7 milliards de dollars à l'entreprise Oracle. Ces puces pourraient ensuite être louées à OpenAI. La course à l'intelligence artificielle repose de plus en plus sur l'emprunt.\n\n## La Grèce et la Californie protègent les mineurs en ligne.\nÀ partir de vendredi, la Grèce interdit les réseaux sociaux aux moins de 15 ans. En Californie, un juge a refusé de bloquer une loi limitant les fonctions addictives pour les moins de 16 ans. Google et le groupe Meta comptent faire appel.\n\n# On passe à la géopolitique.\n\n## L'Ukraine et la Russie échangent des prisonniers.\nChaque camp en a rendu 350 mercredi, et un second échange est attendu ce jeudi, pour 1 400 personnes au total. Une trêve de 48 heures a commencé mercredi soir, après de nouvelles frappes.\n\n## Cuba dément toute négociation avec les États-Unis.\nDonald Trump parle de discussions extrêmement bonnes avec La Havane. Le président cubain le dément. Selon le Kremlin, Vladimir Poutine a transmis à Donald Trump des idées cubaines pour éviter l'escalade.\n\n## Les Houthis menacent des ports saoudiens.\nCes rebelles du Yémen disent avoir frappé des sites d'énergie en Arabie saoudite. Ils demandent l'évacuation de sept ports de la mer Rouge. Riyad n'avait pas confirmé ces attaques.\n\n# L'actualité en France.\n\n## Le budget 2027 est validé pour l'essentiel.\nLe Conseil constitutionnel a censuré quelques mesures, dont la pénalité pour les rendez-vous médicaux manqués. La hausse de l'impôt sur les indemnités de licenciement est maintenue. Les deux budgets peuvent maintenant être promulgués.\n\n## Le site de l'Assemblée nationale a été piraté.\nL'auteur présumé affirme avoir volé 35 millions de lignes de données, ce qui n'est pas confirmé. Le Premier ministre Sébastien Lecornu parle d'une vague d'attaques sans précédent. Une enquête est ouverte.\n\n## Plusieurs règles changent vendredi.\nLes retraites de base augmentent de 1,8 %, avec un effet visible au versement de février. Le cumul entre emploi et retraite est durci pour les nouveaux retraités. Le prix repère du gaz monte de 3,9 %.\n\n# La finance, vue d'ensemble.\n\n## L'industrie chinoise recule pour le troisième mois.\nL'indice officiel d'activité des usines est à 49,5 en décembre. Sous 50, cela signale un recul. La haute technologie progresse, mais la demande des consommateurs reste faible.\n\n# Et pour finir, la découverte du jour.\n\n## La fusée Starship a été récupérée en entier.\nLa tour de lancement de SpaceX, au Texas, a rattrapé le premier étage le 21 décembre, puis le vaisseau le lendemain. C'est une première pour une fusée partie en orbite. Réutiliser les deux étages pourrait faire baisser le coût des lancements.\n\n# En conclusion, trois points à retenir.\nEn Ukraine, une trêve commence avec un échange de prisonniers.\nEn France, le budget 2027 passe l'essentiel de son dernier contrôle.\nEt SpaceX a franchi un cap vers des fusées réutilisables.\n\nC'était le Brief du matin. Les sources sont dans la description. Prochain épisode demain matin.",
+ "sources": [
+  {
+   "titre": "AP : du code de Gemini volé (en anglais)",
+   "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+  },
+  {
+   "titre": "The Hill : intrusion chez Google (en anglais)",
+   "url": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/"
+  },
+  {
+   "titre": "Business Recorder : l'emprunt d'Oracle (en anglais)",
+   "url": "https://www.brecorder.com/news/40456037/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-reports"
+  },
+  {
+   "titre": "Euronext : Oracle et les puces d'OpenAI (en anglais)",
+   "url": "https://live.euronext.com/en/financial-news/oracle-borrowing-16-billion-buy-openais-jalapeno-chips-information-reports"
+  },
+  {
+   "titre": "franceinfo : la Grèce et les réseaux sociaux",
+   "url": "https://www.franceinfo.fr/monde/grece/en-2027-la-grece-va-serrer-la-vis-face-aux-reseaux-sociaux_8350511.html"
+  },
+  {
+   "titre": "Rappler : la loi californienne maintenue (en anglais)",
+   "url": "https://www.rappler.com/technology/social-media/us-judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law/"
+  },
+  {
+   "titre": "Boursorama : échange de prisonniers avant la trêve",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/echange-de-prisonniers-entre-ukraine-et-la-russie-avant-la-treve-du-nouvel-an-def081057fd93e5bf69396745ffd8893"
+  },
+  {
+   "titre": "CBS News : la trêve du Nouvel An (en anglais)",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+  },
+  {
+   "titre": "Euronews : la réponse du président cubain (en anglais)",
+   "url": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention"
+  },
+  {
+   "titre": "ABC Australie : Cuba et les discussions (en anglais)",
+   "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"
+  },
+  {
+   "titre": "Quartz : les attaques revendiquées par les Houthis",
+   "url": "https://fr.qz.com/houthis-say-attacked-saudi-energy-facilities-ports-123026"
+  },
+  {
+   "titre": "Al Jazeera : les ports saoudiens menacés (en anglais)",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+   "titre": "LCP : la décision sur les budgets",
+   "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+  },
+  {
+   "titre": "franceinfo : la taxe sur les rendez-vous manqués censurée",
+   "url": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html"
+  },
+  {
+   "titre": "France 24 : le piratage de l'Assemblée",
+   "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s"
+  },
+  {
+   "titre": "ICI : la réaction de Sébastien Lecornu",
+   "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-dans-la-nuit-de-mardi-a-mercredi-4696236?at_locale=56"
+  },
+  {
+   "titre": "Info.gouv.fr : ce qui change en janvier 2027",
+   "url": "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027"
+  },
+  {
+   "titre": "Carsat Rhône-Alpes : la retraite au 1er janvier",
+   "url": "https://www.carsat-ra.fr/home/partenaire/actualites-partenaire/toutes%20les%20actualites/retraite-ce-qui-change-au-1er-ja.details-actualite.html"
+  },
+  {
+   "titre": "Beloud : l'activité des usines chinoises",
+   "url": "https://www.beloud.com/news/154884035"
+  },
+  {
+   "titre": "Xinhua, média d'État chinois : l'indice de décembre (en anglais)",
+   "url": "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html"
+  },
+  {
+   "titre": "Le Temps : le vaisseau Starship rattrapé",
+   "url": "https://letemps.ch/sciences/spacex-franchit-une-etape-majeure-en-reussissant-a-rattraper-le-deuxieme-etage-de-sa-megafusee-starship"
+  },
+  {
+   "titre": "Euronews : la récupération totale de Starship",
+   "url": "https://fr.euronews.com/2026/12/22/spacex-reussit-une-premiere-mondiale-la-recuperation-totale-de-starship"
+  }
+ ]
+}
